@@ -7,13 +7,13 @@ powered by the Universal Gas Framework (UGF). Users connect their
 wallet and mint verifiable achievement badges paying only TYI Mock USD — 
 zero ETH required at any point.
 
-Built for Microsoft Hackathon 2025 · Tychi Labs / UGF · Track: Minting
+Built for Mumbai Hackathon 2026 · Tychi Labs / UGF · Track: Minting
 
 ---
 
 ## 🚀 Live Demo
 
-🔗 [your-deployment-url-here]
+🔗 https://velvety-blancmange-371035.netlify.app/
 
 ---
 
